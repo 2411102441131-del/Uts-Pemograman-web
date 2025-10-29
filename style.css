@@ -1,0 +1,35 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #000;
+}
+
+.bg-gray {
+  background-color: #dcdcdc;
+}
+
+/* Garis vertikal di Informasi Pengiriman */
+.vertical-line {
+  border-left: 3px solid black;
+  padding-left: 15px;
+}
+
+/* Checklist dengan centang 🗸 hijau */
+.checklist li {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 10px;
+}
+
+.checklist li::before {
+  content: "🗸";
+  position: absolute;
+  left: 0;
+  color: #28a745;
+  font-size: 18px;
+  line-height: 1;
+}
+
+/* Table */
+.table th, .table td {
+  vertical-align: middle;
+}
